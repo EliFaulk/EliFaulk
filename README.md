@@ -1,16 +1,22 @@
-## Hi there 👋
+## Hi, I'm Eli 👋
 
-<!--
-**EliFaulk/EliFaulk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- *Currently* a junior at Littleton High School and am enrolled in the Computer Science pathway at EPIC Campus Littleton
 
-Here are some ideas to get you started:
+## Classes, Experience, & Certification
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- *Python*: PCEP Certified for entry-level, Intro to Computer Science 1 (LHS), Raspberry Pis and Python (EPIC), Foundations of Artificial Intelligence (EPIC)
+- *C#*: Video Game Development in Technology Student Association (2nd place at State Conference)
+- *Java*: AP Computer Science A
+
+## Projects
+
+- *AP Computer Sciene A Projects*:
+- https://github.com/EliFaulk/lab-15-EliFaulk.git
+- https://github.com/EliFaulk/lab-14-EliFaulk.git
+
+## Other Skills & Interests
+
+- *Art*: Pixel art, pen, pencil, alcohol marker
+- *Music*: Drums, piano, clarinet, beginner guitar
+- *Storytelling*: I enjoy writing stories and building worlds
+
