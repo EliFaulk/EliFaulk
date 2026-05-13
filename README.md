@@ -13,6 +13,7 @@
 - *AP Computer Sciene A Projects*:
 - https://github.com/EliFaulk/lab-15-EliFaulk.git
 - https://github.com/EliFaulk/lab-14-EliFaulk.git
+- https://github.com/EliFaulk/DoublyLinkedList.git
 
 ## Other Skills & Interests
 
